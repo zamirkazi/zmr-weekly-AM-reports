@@ -1,0 +1,782 @@
+{
+  "meta": {
+    "week": "2026-W50",
+    "weekEnding": "2026-12-14",
+    "periodCovered": "Dec 7 - Dec 14, 2026",
+    "generatedAt": "2026-12-14T17:53:46Z",
+    "meetingCount": 95,
+    "meetingsWithSummaries": 68,
+    "meetingCountNote": "95 Fireflies records 2026-12-07 to 2026-12-14 (2 paginated calls); 68 with processed summaries, 27 silent/skipped; duplicates from Fred/organizer recordings. fireflies_get_summary pulled for 6 key property meetings; the rest from inline summaries.",
+    "meetingIds": [
+      "01M9NY3ZKA807C3T3DJDY1JCZB",
+      "01M9TH9ZT691H3PA01TF8TT4WM",
+      "01M978NEDB8BQGWRQ0KZ5P5CRT",
+      "01M9B7SCGK2KEW8F8G0HRH1AA1",
+      "01M9TC05BJ8X72SN749F80WNXY",
+      "01M90R22CTHCM6WJQPTQVBJFFJ",
+      "01M9EKBZ0A3C8VM3RWAWV3Q3K6",
+      "01M9KBDHVWZFNYT67CR73S27QA",
+      "01M9KBC62SKD32F0FJEWZQMZ9D",
+      "01M9EKBVH7T0Z16XJCDMSSKNHJ",
+      "01M9EAV1D2CFY61CK9G45043GY",
+      "01M9K48JZF2M39J800T0CPM1CR",
+      "01M9K47JFS7SC7VY2VJVN15AT1",
+      "01M90R22FVBC2AG4XQB2DG9056",
+      "01M8Z7AF4NR04DYRYGJ3J0D2D3",
+      "01M9K3AK2JMDWXTNN4QER8K9E2",
+      "01M9K3A3RCAJGGPF36EJ5R1MP2",
+      "01M9K19B4B1NX8CZ8DGJ31M0EK",
+      "01M90WE3R70HTWYMS6PJ0Y8XVV",
+      "01M988WRBJCQFBVMN5VE1NTFGN",
+      "01M9DTFDQ9BEH18MJKWTK1V39V",
+      "01M8Z7AF5528PBB2EJVVMMXWR0",
+      "01M84J56E98J36D68ZWDT5FXEV",
+      "01M9GN8PNACNKC7QTJP0SJYFB1",
+      "01M9E1VR6A0HBG7KAG95VQ17SX",
+      "01M9B7SCHM5EBTP09MZD3YDNND",
+      "01M9B7SCGH547FJ5SX5AX4P5NH",
+      "01M988WRAA7FFJF1ZGGRB945EG",
+      "01M9BB012H55GTAREAHVM2EKR0",
+      "01M8WKJPAVMXX1C9J0DFEDYKX4",
+      "01M9G5T5WTDM697DVDW8FC9FAE",
+      "01M8Y56MAQ8MPJ8BJMS4SXTQ5J",
+      "01M9EC7R6KAB5JAEK3QQF13B00",
+      "01M9EBF5RXM1YWSN7QWSV3QTKB",
+      "01M98TZ1ZQNH7GS51F14SH0HZV",
+      "01M9E7ZZF3PX02HQV1C41Z1N5K",
+      "01M8VKV0EJYBF2K8GK9JG5GGK4",
+      "01M9C22W0GZHTYXTMENG1T2P2R",
+      "01M9DKC6G8SGASFRSCZC87SHJF",
+      "01M9961KACKD7D5SEWXR3S9WFC",
+      "01M9E3SWV7D3ME48KB7AEW4HCB",
+      "01M9E3QC6SEVG38CVBV77VSZ4J",
+      "01M9DZE26C21DZSX5QKZNXY2F4",
+      "01M8VKV0EJV17NQ6C4QN2G5YD1",
+      "01M98ZPYQB20GF4M9E9Y3XH2YR",
+      "01M90NWZC3RT50K65SWV8X704R",
+      "01M9DWYX39DRNZC5JCRH7EQCYP",
+      "01M8VKV0FGPKZASNW9WK3SEAPJ",
+      "01M8VKV0EKJVYMENVDK0DR86H3",
+      "01M963P0XW1H4H37NXVBGH3WNX",
+      "01M99251QC22Q6D1EKDZEQ7YEJ",
+      "01M9DPT5VGBYVEKA929ESF79B4",
+      "01M98JQ2PV1PWRM8JTSHG6S8CX",
+      "01M98P2YE0H8GVJAJFWNY9QE1V",
+      "01M9DKCGJB81V65RKASK6EC2V8",
+      "01M8TB9S8ET2CXMSA1DNDK9WAH",
+      "01M9BM0XMA0CFYCHFMVDBXQJWF",
+      "01M9BN02YPCNH97SGJ0XHGSHY2",
+      "01M8QNFMR3JP9S3RZZA9R393VH",
+      "01M9BNRGNNVCGVRJ29MKZCC889",
+      "01M9BNJN6T1B48A9593BA6RJY6",
+      "01M92KJ5F4PFXC7E098NDZ0W2K",
+      "01M9BNJCT1ZXHE2CARH1294TMT",
+      "01M8RXG5KCEY5515B4NP4TBS8G",
+      "01M9BGE57W5WJDZ02CBKXJH7YJ",
+      "01M8QNFMR1ERCAWAAH84W92553",
+      "01M96CHS59K34PKYBERHV98TZF",
+      "01M9BAMF5FP1GAWN9Y0A4BQE0Q",
+      "01M8RXG5JNQ5YP4A0WN4BZ5K1E",
+      "01M8QNFMR2QHDE1FBBXZYYZ50P",
+      "01M9B9HYE9MWG1TVMHHN2SEGSR",
+      "01M8QNFMR3QAA9W5RV5KM8J0RN",
+      "01M96FRFQRSFS9WAW0ZH32BCX2",
+      "01M963P0SY64MTW5DA8K8CVYV3",
+      "01M9B10YVDV1XTS1T5H5VGRMRQ",
+      "01M8QNFMR1QBZ8VFJS7N557AYY",
+      "01M998385PNG61PB19B0ZWKJ1G",
+      "01M943RX3FA3P4FG64KNRM9VND",
+      "01M8MWGQ2B7CCW6PFK0N6Q1NDP",
+      "01M98HXV50FXCT4RDCZWE3NA66",
+      "01M98WYN3FD72W2521NR8QHN5D",
+      "01M991EKJQZS7HD2QNQF7Y7ZBS",
+      "01M990PTABVG4NDA5DGP6DPYAR",
+      "01M990NZXNMXW3RKPHSYE6NEM5",
+      "01M990GADEVV8FV2HYVZ0C99P5",
+      "01M941842XDSA79KTNCBFDNZ19",
+      "01M8VP64W6X3CSAPS3Y5YFFD1N",
+      "01M98TPR05YYPE8DGM2NENSR5C",
+      "01M8PF3NAW9F05H66NBCH4E4DB",
+      "01M98Q8CK0QJS6R91018W7WMW6",
+      "01M8MWGQ2EH4ZMJ2MXWS1PXTPB",
+      "01M98NEBR8JBWDHMXS7TS3MD3Y",
+      "01M93XBS8H1YDHB43C192FCPD4",
+      "01M93RWXTNA0E7EWC8S2STK4SS",
+      "01M8PB9MMMF1PNM6ZQNR7FX0VR"
+    ],
+    "source": "Fireflies"
+  },
+  "portfolioSnapshot": {
+    "totalUnits": 5651,
+    "avgOccupancy": 0.8877,
+    "occupancyMethod": "unit-weighted across reporting properties",
+    "occupancyReportingProperties": 9,
+    "occupancyReportingUnits": 2198,
+    "avgCollections": 0.9062,
+    "collectionsReportingProperties": 3,
+    "avgDelinquency": 0.0938,
+    "propertiesGreen": 2,
+    "propertiesAmber": 9,
+    "propertiesRed": 8
+  },
+  "properties": [
+    {
+      "name": "The Flats",
+      "market": "Mesa, AZ",
+      "units": 112,
+      "assetManager": "Mike",
+      "occupancy": 0.8839,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "88.39% occupied / 93.75% leased; Jan move-outs a risk",
+      "notes": "Weekly ops (12/9): occupancy 88.39%, leased 93.75%, 1 move-in vs 3 move-outs scheduled. Seven traffic pieces unqualified (income, eviction history); Zillow enhanced plan ($596/mo) produced 3 unqualified leads. Units 250/255 repriced to $900/$965 with concessions removed; Unit 155 preleased at $1,399. Evictions filing by Friday; March renewal pricing approved; guarantor renewal policy open. Budget (12/7): 2027 occupancy reset from 91.8% to 88.4% with down units counted as vacant. Insurance paid ~$38K for the chiller repair plus ~$4K acid wash. Business plan: value-add capital likely zero (work since Aug 2025 was replacement/lender-required)."
+    },
+    {
+      "name": "Nightingale on 25th",
+      "market": "Deer Valley, AZ",
+      "units": 240,
+      "assetManager": "Mike",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "Not discussed; last known 80.12% under receiver",
+      "notes": "No meeting coverage this week. Last known (W43, 10/20): 80.12% occupancy, daily skips, evictions, flooding and pipe issues, ~$500K of repairs needed, receiver in place with limited approvals. The 12/10 receivership call mentions receiver fees for 'properties 546 and 346' but does not name the second property, so nothing is attributed here."
+    },
+    {
+      "name": "The Julia",
+      "market": "Mesa, AZ",
+      "units": 320,
+      "assetManager": "Mike",
+      "occupancy": 0.9063,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "Receivership: 90.63% occ; moving toward REO; ZMR access ending",
+      "notes": "Case 546 receivership call (12/10, Greystar/Starwood): occupancy ~90.63%, 4 apps approved last week, ~26 vacant (about 10 vacant-leased, 5 rent-ready), 23-unit Nov-Dec turn plan. Delinquency ~$30K as of 12/9 with 17 five-day notices. Roof survey Dec 15-18 and AEI property condition assessment Dec 16. Transition contacts introduced for the move toward REO operations. The receiver team plans to end ZMR's access to the weekly call and share monthly financials only. Red: ZMR no longer controls the asset."
+    },
+    {
+      "name": "The Boardwalk",
+      "market": "Fort Myers, FL",
+      "units": 338,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "17 tours / 1 app in Leasing Week; AP ~$408K; NOI forecast falling",
+      "notes": "Slate ops (12/8): Leasing Week produced 17 tours and 1 application (floor-plan objections, missing fixtures, weak follow-up); 4 apps the prior week (1 fraudulent SSN). Shifting spend from Apartments.com ($511/mo, no traffic) to PPC/SEO and Zillow ($1,185 for 3 months). Repeated fence/gym-door damage; cameras planned. Parking repairs done under reduced lender scope; gates and car-wash meter (TECO) blocked. Megan/Garrett (12/8): AP ~$408K, potential $254K release could cut it to ~$152K; $245K tax distribution earmarked for asphalt. Slate deck: NOI forecast down from ~$2.1M to ~$1.785M. Note: the Slate summary says November occupancy closed 'just below 97%', which conflicts with W43 (86.1%) and the NOI deck; not used until verified."
+    },
+    {
+      "name": "Hanley Place",
+      "market": "Tampa, FL",
+      "units": 400,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "AP ~$896K; Slate questioning >$1M off-budget; backdated POs",
+      "notes": "Slate ops (12/8): occupancy stabilized at a lower level; 10 move-ins vs 12 move-outs (nonpayment evictions); make-ready backlog cut 17 to 8; two weeks free on Dec 1BRs; CoC referral outreach for 3BRs; Building 19 fire panel done. AP fell from >$1M to ~$896K (could reach ~$429K with tax/reserve/lender releases); $100K moved from capital reserve and $131K replacement-reserve draw planned. Garrett/Sugandha (12/10) found POs entered materially late (payables >$200K vs ~$28K recorded); management change discussed, no decision. Slate is questioning >$1M of costs outside budget."
+    },
+    {
+      "name": "Skye at Conway",
+      "market": "Orlando, FL",
+      "units": 220,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "No ops call; funding unconfirmed, ~$13K AM fees unpaid",
+      "notes": "No weekly ops call this week. AM team (12/11): lender funding receipt still needs bank confirmation and may be the last near-term chance to clear payables. Waterfall shortfall needs lender clarification; ~$13K AM fees unpaid; budget Version 4 still requested from Maria. No 2027 business plan required. Last known (W43): 92.73% occupied; a Jan 9 loan maturity was flagged then and was not discussed this week."
+    },
+    {
+      "name": "Skye Oaks (Palms at Palisades)",
+      "market": "Brandon, FL",
+      "units": 125,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "No KPIs; roof/attic-vent docs open for lender",
+      "notes": "Parcels again not distinguished. Megan/Garrett (12/8): roof and attic-vent documentation for the lender is incomplete; management performance concerns raised alongside Hanley and Boardwalk (no change decided). Sugandha is drafting the Skye Oaks business plan (some template figures wrong); leasing-office work classified as maintenance. No occupancy or collections discussed."
+    },
+    {
+      "name": "Skye Oaks (Brandon Oaks)",
+      "market": "Brandon, FL",
+      "units": 160,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "No KPIs; see Palms at Palisades",
+      "notes": "Same as Palms at Palisades: meetings referred to 'Sky Oaks' as one campus. Roof/attic-vent lender documentation outstanding; business plan in progress. No parcel-level occupancy or collections."
+    },
+    {
+      "name": "Skye Reserve",
+      "market": "Brandon, FL",
+      "units": 982,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "Off fire watch; Phase 3 windows ~$300K-$415K + doors $144K; 12/11 hearing",
+      "notes": "Fire-watch call (12/7): prior violations closed and property removed from fire watch, but a new notice is open; county may require replacing ~315 Phase 3 bedroom windows (feared up to ~$1M). Weekly ops (12/8): bids ~$300K for 315 units (lower bid excludes drywall/stucco; ~$415K with drywall); stairwell fire doors ~$144K; fire panel repaired, install 12/15; 10-year sealed detectors installed. Leasing -3 net last week; six-week special kept; 3 residents month-to-month; maintenance backlog from inspections. Outcome of the Friday 12/11 hearing was not in any meeting this week. ~$319K insurance refund to Lockton not yet received. Megan/Murlidhar tracker: ~152% LTV. AM fee aging $479,969 after payments. Garrett/Sugandha summary called this 'Sky Oaks'; the 315-window quote is attributed to Skye Reserve."
+    },
+    {
+      "name": "Preserve at Riverwalk",
+      "market": "Bradenton, FL",
+      "units": 300,
+      "assetManager": "Nicole",
+      "occupancy": 0.9,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "90% occ / 91.33% pre-leased; reserve shortfall cut to $87K",
+      "notes": "Site update (12/10, Nancy; untitled 'Leasing, Operations, and Retention Update' attributed to Preserve from the Bradenton/waterfront/pier context): 90% occupied, 91.33% pre-leased (11/30-12/6); 2 months free on 2BR, 1 month on 1BR; 4 uncertain Dec renewals secured; 3 units in eviction; 26 vacant-ready units; 8 open work orders (staff absences). PPC (12/9): radius widened 7 to 8 miles, 3BR ad group paused. AM team (12/11): interest-reserve shortfall down from ~$400K to ~$87K; $518K excess tax/insurance held by lender; separate lender and on-site budgets. Loan modification or extension may be needed (tracker). Lender budget deadline 12/15."
+    },
+    {
+      "name": "Skye at Hunter's Creek",
+      "market": "Kissimmee, FL",
+      "units": 216,
+      "assetManager": "Nicole",
+      "occupancy": 0.9259,
+      "collections": 0.9585,
+      "delinquency": 0.0415,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "92.59% occ, 95.85% collections; DSCR 1.04x vs 1.05x min",
+      "notes": "Weekly (12/8): occupancy 92.59% (3 move-ins to 93.5%; goal 95-96%), 7 tours MTD vs 5 last year, collections 95.85% at 12/6, renewals Dec 20% / Jan 44%, 74 open work orders. Concessions: half month 1BR, one month 2BR/3BR; plan to reduce upfront concessions in January. Garrett/Sugandha (12/7): DSCR 1.04x against a 1.05x minimum; bulk internet at $28/unit could support a $60 charge. AP fell from $354K to $121K but ~$49K AM fees still owed. Revised budget approved for Slate."
+    },
+    {
+      "name": "Park at Peachtree Hills",
+      "market": "Atlanta, GA",
+      "units": 118,
+      "assetManager": "Mike",
+      "occupancy": 0.932,
+      "collections": 0.91,
+      "delinquency": 0.09,
+      "status": "green",
+      "tier": "performing",
+      "headline": "93.2% occ heading to 95%; only asset with positive equity",
+      "notes": "Weekly ops (12/9): 93.2% occupied with 2 pending apps expected to reach 95% by month-end; both studios leased without concessions; J4 cut to $1,275; Dec renewal retention ~70%, D4 renewed at $1,299. Collections 91% with $12,793 expected by 12/25. Roof bids $5,425/$6,280 under review; Building B/E sewer repair underway pending watershed easement signature. Budget: RPM reforecast errors (actuals only through Sept) delaying the package. Megan/Murlidhar tracker: the only property still retaining equity after debt. Upgraded from amber."
+    },
+    {
+      "name": "Upland Townhomes",
+      "market": "Mableton, GA",
+      "units": 348,
+      "assetManager": "Mike",
+      "occupancy": 0.88,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "88% occ (90% projected); 41-resident eviction group; license open",
+      "notes": "Weekly (12/9): occupancy 88%, projected 90% with 7 move-ins vs 6 move-outs in 30 days; 12 tours, 12 apps; Dec renewals 56.25%. Eviction-related group of 41 residents (may fall to 25-30 via promise-to-pays), court signatures the blocker; 0-30 day delinquency ~$22K. Three lender-priority projects due by month-end; GT Sky turn pricing being renegotiated. AM team (12/11): business license still unresolved; citation reduced to $55; backflow devices purchased; attorneys advise reapplying; Mike's attorney call Monday 12/14."
+    },
+    {
+      "name": "Ninety-Nine 44",
+      "market": "Dallas, TX",
+      "units": 260,
+      "assetManager": "Mike",
+      "occupancy": 0.8538,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "85.38% occ trending to 87%; 4 fire units offline",
+      "notes": "Walnut ops (12/8): 85.38% occupied, 8 move-ins vs 2 move-outs, 6 apps approved; turns over $700 need Mike's approval. Evolution (12/11): projected ~87% next week, now ahead of Parks at Walnut; ~1% rent increases on select 2BRs. Four 2021 fire-damaged units still offline: ~$300K insurance held by lender (CBRE), bids >$200K/unit vs ~$110K/door value, maybe two units fundable; ~$300K more possible in 2027 (BI claim). Investor questions on the 2027 budget (91% occupancy, bad debt 8% T3 / 12% T12 vs 7% budget) being answered. BOV $24.5M vs $26M purchase. Upgraded from red on occupancy momentum."
+    },
+    {
+      "name": "Parks At Walnut",
+      "market": "Dallas, TX",
+      "units": 308,
+      "assetManager": "Mike",
+      "occupancy": 0.8539,
+      "collections": 0.85,
+      "delinquency": 0.15,
+      "status": "red",
+      "tier": "critical",
+      "headline": "85.39% occ; collections ~85% vs 92% target; ~$200K AP",
+      "notes": "Walnut ops (12/8): 85.39% occupied, 13 move-ins vs 1 move-out in 30 days, 7 apps in progress; collections ~85% vs 92% target with 4 court hearings 12/17. Evolution (12/11): 8 non-fire down units (turns >4 months rent), ~$200K month-end AP on vendor payment plans, 18 months of negative trade-outs; property-tax fund at $97K of $115K, no capital call. Capex reconciliation (12/9): 71 renovated units (~$539K) but only ~$76K capitalized; Julie checking tax-basis impact. BOV $27.5M vs $30.8M purchase."
+    },
+    {
+      "name": "Chimney Hill",
+      "market": "Dallas, TX",
+      "units": 240,
+      "assetManager": "Mike",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "Budget final; ZMR exits managing member role 12/28",
+      "notes": "Budget call (12/9): 2027 budget finalized (total revenue $3,793,262; garage rent $75). AM team (12/11): package sent to Bevpac; lender told ZMR will no longer be managing member of the borrower as of 12/28; no business plan required. Fees review (12/8) notes the Dec 28 transition. No occupancy or collections discussed. Evolution notes Chimney Hill rents run ~8-10% above Walnut-area comps."
+    },
+    {
+      "name": "Skye Isle",
+      "market": "Dallas, TX",
+      "units": 308,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "green",
+      "tier": "performing",
+      "headline": "Rate cap executed; maturity moving to June 2028",
+      "notes": "No ops call this week. AM team (12/11): Isle/Love loan received a six-month rate cap; lender working a 12-month extension moving maturity from June 2027 to June 2028. Opex funding draw ~$134K (Murlidhar/Megan 12/9). Last known (W43): 95.13% occupancy. Held at green pending fresh KPIs."
+    },
+    {
+      "name": "Skye at Love",
+      "market": "Dallas, TX",
+      "units": 440,
+      "assetManager": "Nicole",
+      "occupancy": null,
+      "collections": null,
+      "delinquency": null,
+      "status": "amber",
+      "tier": "watchlist",
+      "headline": "Shares Isle financing extension; opex draw ~$117K",
+      "notes": "No ops call this week. Financing shared with Skye Isle: six-month rate cap executed, extension to June 2028 in progress. Opex funding draw ~$117K. Last known (W43): ~93.9% derived occupancy, rent increases deferred through Q4."
+    },
+    {
+      "name": "Skye Ridge",
+      "market": "Las Vegas, NV",
+      "units": 216,
+      "assetManager": "Nicole",
+      "occupancy": 0.8843,
+      "collections": null,
+      "delinquency": null,
+      "status": "red",
+      "tier": "critical",
+      "headline": "88.43% occ / 89.81% leased; AP $197.6K; 8-week 1BR concession",
+      "notes": "Weekly ops (12/9): occupancy fell to 88.43% after an eviction, leased 89.81%; 2 calls, 2 walk-ins, 29 web leads, 1 tour converted but denied. Eight 1BRs available, concession raised to eight weeks spread across the lease. Two skips, four pending lockouts; $22,413 slab repair needs clarification. AP $197,642.76; $177K received to apply to payables; expected waterfall funds $94,559.25; heavy turns $59,328 and $98,881 upcoming needs. Quarterly draw restrictions possible (Rialto). Tax assessment rising >$1M despite vacancy (AM team). AM fee discrepancy ($2,612 Yardi vs $3,866 tracker)."
+    }
+  ],
+  "risks": [
+    {
+      "rank": 1,
+      "property": "Skye Reserve",
+      "severity": "high",
+      "description": "Fire-code compliance: county may require replacing ~315 Phase 3 bedroom windows (bids ~$300K-$415K; feared up to ~$1M) plus ~$144K of stairwell fire doors. Court clearance still pending; outcome of the 12/11 hearing not yet reported. Asset is at ~152% LTV.",
+      "mitigation": "Garrett/counsel argued sealed-detector alternative at hearing; Jeremy to itemize deficiency costs and get building-by-building bids from four vendors; decide construction oversight (Sid vs RPM Facilities)."
+    },
+    {
+      "rank": 2,
+      "property": "Hanley Place",
+      "severity": "high",
+      "description": "AP still ~$896K after exceeding $1M; Slate is questioning >$1M of off-budget spending and the team found evidence of backdated POs (payables >$200K vs ~$28K recorded). Occupancy stabilized at a lower level.",
+      "mitigation": "$131K replacement-reserve draw and lender releases could cut AP to ~$429K; Garrett comparing POs to invoices; management-change decision pending."
+    },
+    {
+      "rank": 3,
+      "property": "Skye Ridge / The Boardwalk",
+      "severity": "high",
+      "description": "Cash and leasing strain: Skye Ridge occupancy slipped to 88.43% with AP of $197.6K and possible quarterly draw limits; Boardwalk converted 1 of 17 tours with ~$408K AP and NOI forecast down ~15%.",
+      "mitigation": "Ridge: apply $177K plus ~$94.6K waterfall funds to critical vendors, 8-week 1BR concession, military/voucher outreach. Boardwalk: prospect-level loss analysis, shift to PPC/Zillow, $254K lender release request."
+    },
+    {
+      "rank": 4,
+      "property": "Parks At Walnut / Ninety-Nine 44",
+      "severity": "medium",
+      "description": "Dallas workforce assets: Parks collections ~85% vs 92% target, ~$200K recurring AP, 8 down units; 9944 has 4 fire units with restoration bids >$200K/unit. Historical capex capitalization gap (Parks $539K spent vs $76K capitalized) may affect tax basis and investor reporting. Both BOVs below purchase price.",
+      "mitigation": "Accounting review with Julie/Jocel before investor reconciliation; refresh fire-unit bids and seek release of $300K proceeds; continue guarantor bonds and vendor payment plans."
+    },
+    {
+      "rank": 5,
+      "property": "Upland Townhomes",
+      "severity": "medium",
+      "description": "Business license still unresolved with possible City building-code demands and further citations; 41-resident eviction group stalled on court signatures; occupancy 88%.",
+      "mitigation": "Mike's attorney call 12/14 on reapplication; backflow devices purchased; push Cobb County court processing to avoid January carryover."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Megan Burrows",
+      "task": "Confirm Conway lender funding hit the bank account",
+      "property": "Skye at Conway",
+      "priority": "critical",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Follow up on ~$319K Skye Reserve insurance refund (Lockton)",
+      "property": "Skye Reserve",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Answer Slate questions on Hanley AP outside budget",
+      "property": "Hanley Place",
+      "priority": "critical",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Circulate final capitalization policy ($2,500 threshold)",
+      "property": "Portfolio",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Request payment-record access from Tara (RPM proofs of payment)",
+      "property": "Portfolio",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Confirm Skye Ridge quarterly draw restrictions with Rialto",
+      "property": "Skye Ridge",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Arrange accounting review with Julie/Jocel on Parks and 9944 capex",
+      "property": "Parks At Walnut",
+      "priority": "high",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Megan Burrows",
+      "task": "Review Skye Oaks roof and attic-vent lender documentation",
+      "property": "Skye Oaks",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Mike Weiner",
+      "task": "Attorney call on Upland business-license reapplication",
+      "property": "Upland Townhomes",
+      "priority": "critical",
+      "dueDate": "2026-12-14"
+    },
+    {
+      "owner": "Mike Weiner",
+      "task": "Pursue release of ~$300K fire insurance proceeds and submit refreshed bids",
+      "property": "Ninety-Nine 44",
+      "priority": "high",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Mike Weiner",
+      "task": "Send loan-assumption BOVs to Kent Ledbetter",
+      "property": "Ninety-Nine 44",
+      "priority": "medium",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Mike Weiner",
+      "task": "Review revised 9944 investor responses before sending",
+      "property": "Ninety-Nine 44",
+      "priority": "high",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Mike Weiner",
+      "task": "Sign Atlanta watershed easement / right-of-entry",
+      "property": "Park at Peachtree Hills",
+      "priority": "medium",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Mike Weiner",
+      "task": "Develop guarantor renewal approach",
+      "property": "The Flats",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Garrett Jones",
+      "task": "Report Skye Reserve 12/11 hearing outcome and next steps",
+      "property": "Skye Reserve",
+      "priority": "critical",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Garrett Jones",
+      "task": "Compare Hanley POs to source invoices; follow up on lender releases",
+      "property": "Hanley Place",
+      "priority": "critical",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Garrett Jones",
+      "task": "Clarify Conway waterfall shortfall with lender",
+      "property": "Skye at Conway",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Garrett Jones",
+      "task": "Verify whether concrete repairs are a formal lender requirement",
+      "property": "The Boardwalk",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Sugandha Siddharth",
+      "task": "Submit Hanley reserve draw (~$23K revised) and confirm lender surplus",
+      "property": "Hanley Place",
+      "priority": "high",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Sugandha Siddharth",
+      "task": "Finalize Sky Reserve, Hunter's Creek and Preserve budget packages",
+      "property": "Portfolio",
+      "priority": "critical",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Sugandha Siddharth",
+      "task": "Send Preserve budget to lender",
+      "property": "Preserve at Riverwalk",
+      "priority": "critical",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Sugandha Siddharth",
+      "task": "Request Conway budget Version 4",
+      "property": "Skye at Conway",
+      "priority": "high",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Aditi Chhabra",
+      "task": "Complete Peachtree Hills budget package once RPM fixes reforecast",
+      "property": "Park at Peachtree Hills",
+      "priority": "high",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Aditi Chhabra",
+      "task": "Resolve Walnut reforecast figures",
+      "property": "Parks At Walnut",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Aditi Chhabra",
+      "task": "Finish 9944 investor response (tax budget, $18K correction, utilities)",
+      "property": "Ninety-Nine 44",
+      "priority": "high",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Aditi Chhabra",
+      "task": "Complete Flats business plan with Yardi-aligned capex classes",
+      "property": "The Flats",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Murlidhar Yadav",
+      "task": "Complete Slate deck before 12/16 call",
+      "property": "Portfolio",
+      "priority": "critical",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Murlidhar Yadav",
+      "task": "Add GL detail and send Parks/9944 reconciliation files",
+      "property": "Parks At Walnut",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Murlidhar Yadav",
+      "task": "Finish portfolio tracker and cash-flow roll-up",
+      "property": "Portfolio",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Julie Dugoni",
+      "task": "Consult tax team on historical capitalization catch-up",
+      "property": "Parks At Walnut",
+      "priority": "high",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Jeremy Leasure (RPM)",
+      "task": "Itemize deficiency costs; get 4-vendor Phase 3 window and door pricing",
+      "property": "Skye Reserve",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Jessica Jackson (site)",
+      "task": "Clean up and send Skye Ridge payables spreadsheet; vendor settlements",
+      "property": "Skye Ridge",
+      "priority": "high",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "owner": "Jenique Wilkerson (site)",
+      "task": "Push Cobb County eviction signatures; renegotiate GT Sky turn pricing",
+      "property": "Upland Townhomes",
+      "priority": "high",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "David Garcia (site)",
+      "task": "Prospect-level notes for non-leasing Boardwalk tours; new incentives",
+      "property": "The Boardwalk",
+      "priority": "high",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "owner": "Nicole King (site)",
+      "task": "Close 2 pending apps to reach 95%; roof bid update to Mike",
+      "property": "Park at Peachtree Hills",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "owner": "Nancy (site)",
+      "task": "Friday bundle: cash/payables, client-walk tracker, irrigation quotes",
+      "property": "Preserve at Riverwalk",
+      "priority": "medium",
+      "dueDate": "2026-12-18"
+    }
+  ],
+  "wins": [
+    {
+      "property": "Park at Peachtree Hills",
+      "description": "93.2% occupied and heading to 95% by month-end; studios leased without concessions; the only asset still showing positive equity after debt."
+    },
+    {
+      "property": "Ninety-Nine 44",
+      "description": "Occupancy trending from 85.4% toward ~87%, now ahead of Parks at Walnut; selective ~1% 2BR rent increases holding."
+    },
+    {
+      "property": "Preserve at Riverwalk",
+      "description": "Interest-reserve shortfall cut from ~$400K to ~$87K; 90% occupied and 91.33% pre-leased with 26 vacant-ready units."
+    },
+    {
+      "property": "Skye Isle / Skye at Love",
+      "description": "Six-month rate cap executed; 12-month extension moving maturity from June 2027 to June 2028."
+    },
+    {
+      "property": "Skye Reserve",
+      "description": "Prior violations closed and property removed from fire watch; fire panel repaired instead of replaced (install 12/15)."
+    },
+    {
+      "property": "The Flats",
+      "description": "Insurance recovered ~$38K for the chiller repair plus ~$4K acid wash after a broader claim submission."
+    },
+    {
+      "property": "Skye at Hunter's Creek",
+      "description": "Collections 95.85%; AP down from $354K to $121K; tours up year over year (7 vs 5)."
+    },
+    {
+      "property": "Hanley Place",
+      "description": "Make-ready backlog cut from 17 to 8 units; AP reduced from >$1M to ~$896K; Building 19 fire panel complete."
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Get the Skye Reserve hearing outcome in writing this week",
+      "detail": "Nothing from the 12/11 hearing reached Fireflies. Lock the window/door scope before signing a ~$300K-$415K contract, and require drywall/stucco in the base bid to avoid change orders."
+    },
+    {
+      "title": "Decide on Hanley management",
+      "detail": "Backdated POs and >$1M of off-budget AP are now documented. Set a decision date with Slate before the Dec 18 presentation rather than carrying it into January."
+    },
+    {
+      "title": "Use a live-review gate for RPM budgets before Dec 18",
+      "detail": "Three RPM versions in two hours were all wrong (Peachtree, Walnut, 9944). Have Aditi screen-share with RPM before any further version is sent."
+    },
+    {
+      "title": "Stop counting uneconomic down units as recoverable",
+      "detail": "9944 fire units (bids >$200K/unit vs ~$110K value) and Parks' 8 down units: budget them as offline for 2027 and pursue insurance cash, not restoration."
+    },
+    {
+      "title": "Confirm Conway's funding and loan maturity",
+      "detail": "W43 flagged a Jan 9 maturity; this week only funding receipt was discussed. Confirm the maturity plan and wire status now."
+    },
+    {
+      "title": "Underwrite workforce assets at ~4% bad debt",
+      "detail": "Per Mike and Evolution: 95% collections create another 5% effective vacancy. Apply to 2027 budgets and future BOVs."
+    },
+    {
+      "title": "Restore weekly ops calls for Conway, Isle, Love and Skye Oaks",
+      "detail": "Four Nicole-portfolio assets had no ops KPIs in Fireflies this week; split Skye Oaks reporting by parcel."
+    }
+  ],
+  "coverageGaps": [
+    {
+      "property": "Nightingale on 25th",
+      "lastKnownStatus": "red",
+      "note": "No meeting coverage. Last known (W43): 80.12% occupancy, receiver in place, ~$500K repairs."
+    },
+    {
+      "property": "Skye at Conway",
+      "lastKnownStatus": "amber",
+      "note": "No ops call; only funding/fee discussion. Last known occupancy 92.73% (W43); Jan 9 maturity flagged in W43, not discussed."
+    },
+    {
+      "property": "Skye Isle",
+      "lastKnownStatus": "green",
+      "note": "No ops call; financing only. Last known 95.13% occupancy (W43)."
+    },
+    {
+      "property": "Skye at Love",
+      "lastKnownStatus": "amber",
+      "note": "No ops call; financing only. Last known ~93.9% derived occupancy (W43)."
+    },
+    {
+      "property": "Skye Oaks (Palms at Palisades)",
+      "lastKnownStatus": "amber",
+      "note": "No KPIs; parcels not distinguished (lender docs and business plan only)."
+    },
+    {
+      "property": "Skye Oaks (Brandon Oaks)",
+      "lastKnownStatus": "amber",
+      "note": "No KPIs; same as above."
+    },
+    {
+      "property": "Chimney Hill",
+      "lastKnownStatus": "amber",
+      "note": "Budget and ownership transition only; no occupancy or collections."
+    },
+    {
+      "property": "The Boardwalk, Hanley Place, Skye Reserve (occupancy)",
+      "lastKnownStatus": "red",
+      "note": "Discussed at length but no reliable occupancy figure this week (Boardwalk's 'just below 97%' unverified)."
+    }
+  ],
+  "attributionNotes": [
+    "The 12/10 'Leasing, Operations, and Retention Update' (Garrett) names no property; attributed to Preserve at Riverwalk from Nancy (also on the Bradenton PPC call), waterfront/pier and Parrish/Sarasota comp references.",
+    "Garrett/Sugandha (12/8) summary refers to a Friday magistrate hearing and a $298K quote for 315 Phase 3 windows as 'Sky Oaks'; attributed to Skye Reserve, which matches the Skye Reserve ops call.",
+    "Case 546 receivership call is titled 'Julia'; its 90.63% occupancy is attributed to The Julia. W43 noted receiver comments naming Nightingale on a Flats-titled call; Nightingale gets no figure this week.",
+    "Four fire-damaged down units attributed to Ninety-Nine 44 (Evolution call: Parks 'also' has 8 non-fire down units; investor response for 9944 covers the down-unit bids).",
+    "Boardwalk 'November occupancy just below 97%' (Slate ops summary) conflicts with W43 86.1% and Slate's NOI decline narrative; not used.",
+    "Garrett/Sugandha 12/14 'Skyso' occupancy ramp (88% May to 92% Nov 2027) could not be tied to a property and was not used."
+  ],
+  "narrative": [
+    "Week 50 was dominated by 2027 budget and business-plan work rather than leasing. Budgets are due Friday, December 18; business-plan presentations moved to January, with the Slate presentation still set for December 18 after a December 16 prep call. RPM drafts for Peachtree Hills, Walnut and 9944 kept coming back with reforecast and proofreading errors (three wrong versions in two hours), so the team is moving to live screen-share reviews.",
+    "Operating results were mixed. Of the 9 properties with an occupancy figure, unit-weighted occupancy was 88.8% across 2,198 units. Peachtree Hills (93.2%, heading to 95%) and Hunter's Creek (92.59%, 95.85% collections) lead. The Dallas workforce pair sit near 85%, though 9944 is trending toward 87% and has passed Parks at Walnut, whose collections (~85%) remain the weakest reported. Skye Ridge slipped to 88.43% after an eviction, and Boardwalk converted only 1 of 17 Leasing Week tours.",
+    "Capital and liquidity are the main story. Skye Reserve is off fire watch but faces a possible ~$300K-$415K Phase 3 window replacement plus ~$144K of fire doors, pending the December 11 hearing. Hanley AP is down to ~$896K, but Slate is questioning more than $1M of off-budget spending and the team found backdated purchase orders. The portfolio tracker shows value down ~77% from an $831M purchase basis to ~$190M, with Peachtree Hills the only asset retaining equity. On the positive side, Preserve's interest-reserve shortfall fell from ~$400K to ~$87K, and Isle/Love secured a rate cap with a maturity extension to June 2028 in progress.",
+    "Control changes: The Julia's receiver is moving toward REO and will end ZMR's access to its weekly call, and ZMR steps down as managing member at Chimney Hill on December 28. Status mix is 2 green / 9 amber / 8 red (W43: 1 / 9 / 9): Peachtree Hills and 9944 upgraded; no downgrades."
+  ]
+}
