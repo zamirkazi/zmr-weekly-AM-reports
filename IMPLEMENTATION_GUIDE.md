@@ -5,7 +5,7 @@
 **Owner:** Zamir Kazi (zamir@zmrcapital.com)
 **Portfolio:** 19 properties
 **Created:** April 14, 2026
-**Last Updated:** October 19, 2026
+**Last Updated:** December 14, 2026
 
 ---
 
@@ -358,6 +358,12 @@ CRITICAL: The dashboard and all reports MUST use the market (City, State) listed
 | 2026-10-26 | Status changes | Status mix 1/9/9 (was 2/10/7). Upland amber to red (collections 88% to 83%, ~$100K backflow/license exposure). Parks At Walnut amber to red (83.77% occupancy, tax funding need). Peachtree Hills green to amber (traffic decline, concession test). Others held. Unit-weighted occupancy 86.5% across 11 reporting properties; collections partial (Yardi-to-Cemetery feed down since 10/17). |
 | 2026-10-26 | Attribution notes | Receiver comments on the 10/20 budget call (titled Flats Budget Call) name Nightingale, whereas W42 attributed the receiver to The Julia; both red. Skye at Love occupancy derived from 27 vacancies / 440 units (93.86%). Skye Oaks parcels not distinguished in meetings. Preserve at Riverwalk and The Julia had no meeting coverage (Coverage Gaps). |
 | 2026-10-26 | Technical note | Chrome file_upload tool on the GitHub upload page file input worked for index.html and the archive JSON (files placed in the session scratchpad). The guide itself was edited in-browser via fetch + DataTransfer. |
+| 2026-12-14 | Week 50 report generated | Built dashboard from 95 Fireflies records (2026-12-07 to 2026-12-14; 2 paginated calls; 68 processed summaries, 27 silent/skipped, incl. duplicate Fred/organizer recordings). fireflies_get_summary pulled for 6 key property meetings. All 19 properties listed with Section 10 markets; 9 reported occupancy. Portfolio: 88.8% unit-weighted occupancy across 2,198 reporting units, 90.6% average collections (3 reporting), 2 green / 9 amber / 8 red. Week label follows the week-covered convention (ISO 2026-W50). |
+| 2026-12-14 | Deployment and archive | Committed index.html and archive/2026-W50.json to main via the GitHub upload page (Chrome). |
+| 2026-12-14 | Status changes | Upgraded: Park at Peachtree Hills amber to green (93.2%, heading to 95%; only asset with positive equity), Ninety-Nine 44 red to amber (85.4% trending to ~87%). No downgrades vs W43. |
+| 2026-12-14 | Attribution notes | Unnamed 12/10 'Leasing, Operations, and Retention Update' attributed to Preserve at Riverwalk (Nancy, waterfront/pier, Bradenton PPC). 315-window $298K quote and magistrate hearing labelled 'Sky Oaks' in a Garrett/Sugandha summary attributed to Skye Reserve. Case 546 receivership call (titled Julia) gives The Julia 90.63%; receiver is moving toward REO and ending ZMR's call access. Boardwalk 'Nov occupancy just below 97%' not used (conflicts with W43 86.1%). Chimney Hill: ZMR steps down as managing member 12/28. |
+| 2026-12-14 | Gap in archive | No dashboards or archives exist for W44-W49 (last published run was W43 on 2026-10-26); W50 comparisons are against W43. |
+| 2026-12-14 | Tooling note | gh/git API write access to this repo is not enabled for scheduled-task sessions (HTTP 403); the browser upload path remains the only deploy route from scheduled runs. |
 
 ---
 
